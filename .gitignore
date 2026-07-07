@@ -1,0 +1,10 @@
+﻿build/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.tmp
+*.log
+.vs/
+.idea/
+.DS_Store
