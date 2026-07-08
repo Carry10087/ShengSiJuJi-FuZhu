@@ -55,3 +55,11 @@ docs/         开发日志</pre>
 <li>角色轮廓/描边/UI 名称显示系统</li>
 </ul>
 </main></body></html>
+<section>
+<h2>2026-07-08 运行时诊断更新</h2>
+<p class="warn">确认当前 <code>VisiableComponent</code> 补丁没有达到透墙效果，说明真正透视点还没找对。</p>
+<p>新增“打日志”诊断能力：payload 会枚举 Mono 运行时所有已加载程序集，并输出候选方法。</p>
+<pre>D:\SSJJ-4399\fuzhu\SSJJTool_runtime_candidates.txt
+D:\SSJJ-4399\fuzhu\SSJJTool_AssemblyCSharp_all_methods.txt</pre>
+<p>下一步根据这两个文件继续追 <code>RayTrace</code>、<code>WorldTrace</code>、<code>Renderer</code>、<code>Material</code>、<code>ZTest</code>、<code>Outline</code>。</p>
+</section>

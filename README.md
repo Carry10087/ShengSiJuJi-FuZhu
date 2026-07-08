@@ -84,3 +84,23 @@ D:\pearl-tools\msys64\ucrt64\bin\g++.exe -std=c++17 -O2 -municode -mwindows -sta
 - 增加玩家材质 `ZTest Always` / `RenderQueue` / 描边方案；
 - 增加配置保存；
 - 增加补丁状态可视化。
+## 2026-07-08 更新
+
+当前确认：`VisiableComponent` 补丁没有产生透墙效果，说明透视点还没找对。
+
+本次新增运行时诊断：
+
+- 勾选“打日志”后，payload 会枚举 Mono 运行时所有已加载程序集；
+- 导出候选方法到：
+
+```text
+D:\SSJJ-4399\fuzhu\SSJJTool_runtime_candidates.txt
+```
+
+- 导出 `Assembly-CSharp` 运行时所有方法到：
+
+```text
+D:\SSJJ-4399\fuzhu\SSJJTool_AssemblyCSharp_all_methods.txt
+```
+
+这一步用于解决 `Assembly-CSharp.dll` 磁盘加密/混淆导致静态分析不到核心逻辑的问题。后续根据日志继续定位 `RayTrace / WorldTrace / Renderer / Material / ZTest / Outline` 等真正透墙点。
